@@ -2,6 +2,7 @@
     "extends": "./tsconfig.base.json",
     // Visit https://aka.ms/tsconfig to read more about this file
     "compilerOptions": {
+        "types": ["node"],
         "noEmit": true,
         "rewriteRelativeImportExtensions": true
     },

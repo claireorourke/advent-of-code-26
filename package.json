@@ -8,7 +8,7 @@
     "author": "Claire O'Rourke",
     "type": "module",
     "scripts": {
-        "start": "node scripts/hello.ts"
+        "start": "node scripts/index.ts"
     },
     "devDependencies": {
         "@types/node": "^26.6.11",
